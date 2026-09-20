@@ -17,11 +17,49 @@ private:
 
 
 
-### 2. 常用接口
+### 2. 初始化
+
+
+
+默认初始化 ： std::vector<int> vec
+
+
+
+指定元素个数:  std::vector<int> vec(5)
+
+
+
+指定元素个数和初始值: std::vector<int> vec(5, 10)
 
 
 
 
 
-### 3. 注意事项
+
+
+
+
+
+
+### 3. 常用接口
+
+
+
+- vec.size();       // 返回当前容器中元素的数量.
+
+- vec.capacity();   // 返回的是当前容器可以放下的最大元素的数量.
+
+
+
+- vec.data();      // 相当于返回 const T* _start
+
+
+
+- vec.reserve(); 
+
+
+
+
+
+### 4. 注意事项
 
